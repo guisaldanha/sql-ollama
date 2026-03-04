@@ -112,7 +112,7 @@ class AdminerSqlOllama extends Adminer\Plugin {
 
     function sqlPrintAfter() {
 
-        echo "<p><textarea name='ollama' rows='5' cols='50' placeholder='Ask Ollama' autocomplete='off' spellcheck='false'>" .
+        echo "<p><textarea name='ollama' class='sqlarea' rows='5' cols='50' placeholder='Ask Ollama' autocomplete='off' spellcheck='false'>" .
             Adminer\h($_POST["ollama"]) .
             "</textarea>\n";
 
@@ -500,7 +500,7 @@ class AdminerSqlOllama extends Adminer\Plugin {
     }
 
     function screenshot() {
-        return "https://ollama.com/public/ollama.png";
+        return "https://raw.githubusercontent.com/guisaldanha/sql-ollama/refs/heads/main/screenshot.png";
     }
 
 }

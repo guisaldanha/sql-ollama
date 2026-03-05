@@ -1,6 +1,6 @@
-# Adminer SQL Ollama Plugin
+# 🤖 Adminer SQL Ollama Plugin
 
-## Overview
+## 📝 Overview
 
 The **Adminer SQL Ollama Plugin** integrates local AI models via Ollama
 directly into the SQL command interface of Adminer.
@@ -14,7 +14,7 @@ It works similarly to the `sql-gemini` plugin, but everything runs
 
 ------------------------------------------------------------------------
 
-## Features
+## ✨ Features
 
 -   AI-powered SQL generation using Ollama
 -   Fully local execution --- no external API required
@@ -25,7 +25,7 @@ It works similarly to the `sql-gemini` plugin, but everything runs
 
 ------------------------------------------------------------------------
 
-## Tested Model
+## 🧪 Tested Model
 
 In my tests, the small model:
 
@@ -36,7 +36,7 @@ models, you may get high-quality SQL generation.
 
 ------------------------------------------------------------------------
 
-## Requirements
+## ⚙️ Requirements
 
 -   Adminer
 -   Ollama installed and running
@@ -47,7 +47,7 @@ Example:
 
 ------------------------------------------------------------------------
 
-## Installation
+## 📦 Installation
 
 Place the plugin file into:
 
@@ -63,7 +63,7 @@ Example:
 
 ------------------------------------------------------------------------
 
-## Configuration
+## 🛠️ Configuration
 
 Edit:
 
@@ -83,8 +83,7 @@ return array(
 
 ------------------------------------------------------------------------
 
-
-## Demonstration
+## 🎬 Demonstration
 
 AI-generated SQL queries based on natural language prompts, with access to the database schema for accurate results.
 
@@ -95,25 +94,60 @@ Autocomplete suggestions, providing relevant SQL keywords, table names, and colu
 ![Demo: Autocomplete Integration](demo2.gif)
 
 
-## Privacy
+## 🔒 Privacy
 
 Everything runs locally. Your schema is never sent externally.
 
 ------------------------------------------------------------------------
 
-## Support the Developer
+## 📄 License
 
-If this plugin helped you, you can buy me a coffee by clicking here (PayPal):
-[Buy me a coffee](https://www.paypal.com/cgi-bin/webscr?cmd=_xclick&business=guisaldanha@gmail.com&item_name=Buy%20a%20coffee)
+Distributed under the **MIT** license. See the [LICENSE](LICENSE) file for more details.
 
-
-## License
-
-Free distribution allowed, keeping the developer credit.
-
-Developer: Guilherme Saldanha\
-Website: https://guisaldanha.com/
+```
+MIT License — Copyright (c) 2026 Guilherme Saldanha
+```
 
 ------------------------------------------------------------------------
 
-Enjoy 🚀
+## 🔗 Related Adminer Projects
+
+### 🖥️ Adminer Launcher
+
+Standalone desktop application that runs Adminer locally with an embedded PHP server and a native PyWebView interface.\
+https://github.com/guisaldanha/adminer-launcher
+
+### 🤖 SQL Ollama
+
+Adminer plugin that integrates Ollama to generate SQL queries using local AI models.\
+https://github.com/guisaldanha/sql-ollama
+
+### 🎨 Adminer Obsidian Amber
+
+Custom dark theme for Adminer inspired by the Obsidian interface with amber accents.\
+https://github.com/guisaldanha/adminer-obsidian-amber
+
+------------------------------------------------------------------------
+
+## 👨‍💻 Author
+
+Developed by **Guilherme Saldanha**
+- GitHub: [https://github.com/guisaldanha](https://github.com/guisaldanha)
+- Site: [https://guisaldanha.com](https://guisaldanha.com)
+
+------------------------------------------------------------------------
+
+# ❤️ Support the Developer
+
+If this project saves you time or helps your workflow, consider supporting its development.
+
+Ways to help:
+
+- ⭐ Star the repository
+- 🔁 Share with other developers
+- ☕ Buy me a coffee by [clicking here (PayPal)](https://www.paypal.com/cgi-bin/webscr?cmd=_xclick&business=guisaldanha@gmail.com&item_name=Buy%20a%20coffee%20because%20Adminer%20SQL%20Ollama%20plugin)
+
+------------------------------------------------------------------------
+<div align="center">
+  <p>Made with ☕ by Guilherme Saldanha</p>
+</div>
